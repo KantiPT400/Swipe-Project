@@ -9,16 +9,3 @@ This repository is a minimal full-stack app skeleton for the Swipe assignment. I
 ## Run locally
 
 
-1. Open two terminals.
-
-
-2. Backend:
-```bash
-cd backend
-npm install
-node server.js
-
-3.FrontEnd
-cd frontend
-npm install
-npm run dev
