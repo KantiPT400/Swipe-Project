@@ -6,6 +6,3 @@ This repository is a minimal full-stack app skeleton for the Swipe assignment. I
 - Resume parse endpoint (mocked) that extracts name/email/phone with regex
 
 
-## Run locally
-
-
